@@ -1,0 +1,1614 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20252.25.0514.2217                               -->
+<workbook original-version='18.1' source-build='2025.2.0 (20252.25.0514.2217)' source-platform='mac' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <MapboxVectorStylesAndLayers />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <WorksheetBackgroundTransparency />
+    <ZoneBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Sheet1 (Tableau Dashboard Data)' inline='true' name='federated.0bw076a1xiuj1413410f107360if' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Tableau Dashboard Data' name='excel-direct.0mxawvj1wc5w2711v9s380v409df'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='/Users/mohityadav/Downloads/drive-download-20250825T071753Z-1-001/Tableau Dashboard Data.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.0mxawvj1wc5w2711v9s380v409df' name='Sheet1' table='[Sheet1$]' type='table'>
+          <columns gridOrigin='A1:Q3313:no:A1:Q3313:0' header='yes' outcome='2'>
+            <column datatype='date' name='Date' ordinal='0' />
+            <column datatype='string' name='Customer ID' ordinal='1' />
+            <column datatype='string' name='Customer Name' ordinal='2' />
+            <column datatype='string' name='Segment' ordinal='3' />
+            <column datatype='string' name='Country' ordinal='4' />
+            <column datatype='string' name='City' ordinal='5' />
+            <column datatype='string' name='State' ordinal='6' />
+            <column datatype='integer' name='Postal Code' ordinal='7' />
+            <column datatype='string' name='Region' ordinal='8' />
+            <column datatype='string' name='Product ID' ordinal='9' />
+            <column datatype='string' name='Category' ordinal='10' />
+            <column datatype='string' name='Sub-Category' ordinal='11' />
+            <column datatype='string' name='Product Name' ordinal='12' />
+            <column datatype='real' name='Sales' ordinal='13' />
+            <column datatype='integer' name='Quantity' ordinal='14' />
+            <column datatype='real' name='Discount' ordinal='15' />
+            <column datatype='real' name='Profit' ordinal='16' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:Q3313:no:A1:Q3313:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>2</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Date</remote-name>
+            <remote-type>7</remote-type>
+            <local-name>[Date]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Date</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;DATE&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_C24AEFB2179B4DD791AB8D01A9B2E43F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Customer ID</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Customer ID]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Customer ID</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_C24AEFB2179B4DD791AB8D01A9B2E43F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Customer Name</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Customer Name]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Customer Name</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_C24AEFB2179B4DD791AB8D01A9B2E43F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Segment</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Segment]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Segment</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_C24AEFB2179B4DD791AB8D01A9B2E43F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Country</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Country]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Country</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_C24AEFB2179B4DD791AB8D01A9B2E43F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>City</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[City]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>City</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_C24AEFB2179B4DD791AB8D01A9B2E43F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>State</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[State]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>State</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_C24AEFB2179B4DD791AB8D01A9B2E43F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Postal Code</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Postal Code]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Postal Code</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_C24AEFB2179B4DD791AB8D01A9B2E43F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Region</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Region]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Region</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_C24AEFB2179B4DD791AB8D01A9B2E43F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Product ID</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Product ID]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Product ID</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_C24AEFB2179B4DD791AB8D01A9B2E43F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Category</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Category]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Category</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_C24AEFB2179B4DD791AB8D01A9B2E43F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Sub-Category</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Sub-Category]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Sub-Category</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_C24AEFB2179B4DD791AB8D01A9B2E43F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Product Name</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Product Name]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Product Name</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_C24AEFB2179B4DD791AB8D01A9B2E43F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Sales</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Sales]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Sales</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_C24AEFB2179B4DD791AB8D01A9B2E43F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Quantity</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Quantity]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Quantity</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_C24AEFB2179B4DD791AB8D01A9B2E43F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Discount</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Discount]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Discount</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_C24AEFB2179B4DD791AB8D01A9B2E43F]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Profit</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Profit]</local-name>
+            <parent-name>[Sheet1]</parent-name>
+            <remote-alias>Profit</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <precision>15</precision>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;R8&quot;</attribute>
+            </attributes>
+            <object-id>[Sheet1_C24AEFB2179B4DD791AB8D01A9B2E43F]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column datatype='string' name='[City]' role='dimension' semantic-role='[City].[Name]' type='nominal' />
+      <column datatype='string' name='[Country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+      <column aggregation='CountD' datatype='string' default-role='measure' default-type='quantitative' name='[Customer ID]' role='dimension' type='nominal' />
+      <column aggregation='Sum' datatype='integer' default-format='*00000' name='[Postal Code]' role='dimension' semantic-role='[ZipCode].[Name]' type='ordinal' />
+      <column datatype='string' name='[State]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+      <column caption='Sheet1' datatype='table' name='[__tableau_internal_object_id__].[Sheet1_C24AEFB2179B4DD791AB8D01A9B2E43F]' role='measure' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='/var/folders/0b/y6_jr6953kz49ltf2xvg3yqw0000gn/T/tableau-temp/#TableauTemp_0xo1pc71nfe58d1fzocvg0iqwfm4.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='08/25/2025 07:18:58 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>Date</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[Date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Date</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Sheet1</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>326</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_C24AEFB2179B4DD791AB8D01A9B2E43F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Customer ID</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Customer ID]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Customer ID</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>661</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Sheet1_C24AEFB2179B4DD791AB8D01A9B2E43F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Customer Name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Customer Name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Customer Name</remote-alias>
+              <ordinal>2</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>661</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Sheet1_C24AEFB2179B4DD791AB8D01A9B2E43F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Segment</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Segment]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Segment</remote-alias>
+              <ordinal>3</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Sheet1_C24AEFB2179B4DD791AB8D01A9B2E43F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Country</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Country]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Country</remote-alias>
+              <ordinal>4</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Sheet1_C24AEFB2179B4DD791AB8D01A9B2E43F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>City</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[City]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>City</remote-alias>
+              <ordinal>5</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>318</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Sheet1_C24AEFB2179B4DD791AB8D01A9B2E43F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>State</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[State]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>State</remote-alias>
+              <ordinal>6</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>48</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Sheet1_C24AEFB2179B4DD791AB8D01A9B2E43F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Postal Code</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Postal Code]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Postal Code</remote-alias>
+              <ordinal>7</ordinal>
+              <family>Sheet1</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>397</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_C24AEFB2179B4DD791AB8D01A9B2E43F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Region</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Region]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Region</remote-alias>
+              <ordinal>8</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Sheet1_C24AEFB2179B4DD791AB8D01A9B2E43F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Product ID</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Product ID]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Product ID</remote-alias>
+              <ordinal>9</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1249</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Sheet1_C24AEFB2179B4DD791AB8D01A9B2E43F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Category</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Category]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Category</remote-alias>
+              <ordinal>10</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>8</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Sheet1_C24AEFB2179B4DD791AB8D01A9B2E43F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Sub-Category</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Sub-Category]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Sub-Category</remote-alias>
+              <ordinal>11</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>14</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Sheet1_C24AEFB2179B4DD791AB8D01A9B2E43F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Product Name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Product Name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Product Name</remote-alias>
+              <ordinal>12</ordinal>
+              <family>Sheet1</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>17</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Sheet1_C24AEFB2179B4DD791AB8D01A9B2E43F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Sales</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Sales]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Sales</remote-alias>
+              <ordinal>13</ordinal>
+              <family>Sheet1</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1833</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_C24AEFB2179B4DD791AB8D01A9B2E43F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Quantity</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Quantity]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Quantity</remote-alias>
+              <ordinal>14</ordinal>
+              <family>Sheet1</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>14</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_C24AEFB2179B4DD791AB8D01A9B2E43F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Discount</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Discount]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Discount</remote-alias>
+              <ordinal>15</ordinal>
+              <family>Sheet1</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>12</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_C24AEFB2179B4DD791AB8D01A9B2E43F]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Profit</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Profit]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Profit</remote-alias>
+              <ordinal>16</ordinal>
+              <family>Sheet1</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>2012</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Sheet1_C24AEFB2179B4DD791AB8D01A9B2E43F]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Sheet1' id='Sheet1_C24AEFB2179B4DD791AB8D01A9B2E43F'>
+            <properties context=''>
+              <relation connection='excel-direct.0mxawvj1wc5w2711v9s380v409df' name='Sheet1' table='[Sheet1$]' type='table'>
+                <columns gridOrigin='A1:Q3313:no:A1:Q3313:0' header='yes' outcome='2'>
+                  <column datatype='date' name='Date' ordinal='0' />
+                  <column datatype='string' name='Customer ID' ordinal='1' />
+                  <column datatype='string' name='Customer Name' ordinal='2' />
+                  <column datatype='string' name='Segment' ordinal='3' />
+                  <column datatype='string' name='Country' ordinal='4' />
+                  <column datatype='string' name='City' ordinal='5' />
+                  <column datatype='string' name='State' ordinal='6' />
+                  <column datatype='integer' name='Postal Code' ordinal='7' />
+                  <column datatype='string' name='Region' ordinal='8' />
+                  <column datatype='string' name='Product ID' ordinal='9' />
+                  <column datatype='string' name='Category' ordinal='10' />
+                  <column datatype='string' name='Sub-Category' ordinal='11' />
+                  <column datatype='string' name='Product Name' ordinal='12' />
+                  <column datatype='real' name='Sales' ordinal='13' />
+                  <column datatype='integer' name='Quantity' ordinal='14' />
+                  <column datatype='real' name='Discount' ordinal='15' />
+                  <column datatype='real' name='Profit' ordinal='16' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <mapsources>
+    <mapsource name='Tableau' />
+  </mapsources>
+  <worksheets>
+    <worksheet name='KPI_#_of_Customers'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sheet1 (Tableau Dashboard Data)' name='federated.0bw076a1xiuj1413410f107360if' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0bw076a1xiuj1413410f107360if'>
+            <column aggregation='CountD' datatype='string' default-role='measure' default-type='quantitative' name='[Customer ID]' role='dimension' type='nominal' />
+            <column-instance column='[Customer ID]' derivation='CountD' name='[ctd:Customer ID:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='worksheet'>
+            <format attr='font-family' value='Tableau Semibold' />
+            <format attr='font-size' value='28' />
+            <format attr='color' value='#79706e' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0bw076a1xiuj1413410f107360if].[ctd:Customer ID:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{91BBBC68-946D-4A0A-9D7A-E6B5D0F690AF}' />
+    </worksheet>
+    <worksheet name='KPI_Profit'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sheet1 (Tableau Dashboard Data)' name='federated.0bw076a1xiuj1413410f107360if' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0bw076a1xiuj1413410f107360if'>
+            <column datatype='real' name='[Profit]' role='measure' type='quantitative' />
+            <column-instance column='[Profit]' derivation='Sum' name='[sum:Profit:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='worksheet'>
+            <format attr='font-family' value='Tableau Semibold' />
+            <format attr='font-size' value='28' />
+            <format attr='color' value='#79706e' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0bw076a1xiuj1413410f107360if].[sum:Profit:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run>$&lt;</run>
+                <run>[federated.0bw076a1xiuj1413410f107360if].[sum:Profit:qk]</run>
+                <run>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{209256DF-06FD-4EF1-857D-6F0C6AAF96E8}' />
+    </worksheet>
+    <worksheet name='KPI_Sales'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sheet1 (Tableau Dashboard Data)' name='federated.0bw076a1xiuj1413410f107360if' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0bw076a1xiuj1413410f107360if'>
+            <column datatype='real' name='[Sales]' role='measure' type='quantitative' />
+            <column-instance column='[Sales]' derivation='Sum' name='[sum:Sales:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='worksheet'>
+            <format attr='font-family' value='Tableau Semibold' />
+            <format attr='font-size' value='28' />
+            <format attr='color' value='#79706e' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.0bw076a1xiuj1413410f107360if].[sum:Sales:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run>$&lt;</run>
+                <run>[federated.0bw076a1xiuj1413410f107360if].[sum:Sales:qk]</run>
+                <run>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{2A7DBDA3-284C-4421-B80B-8C13F79953DD}' />
+    </worksheet>
+    <worksheet name='Sales_by_Category'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sheet1 (Tableau Dashboard Data)' name='federated.0bw076a1xiuj1413410f107360if' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0bw076a1xiuj1413410f107360if'>
+            <column datatype='string' name='[Category]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Sales]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Segment]' role='dimension' type='nominal' />
+            <column-instance column='[Category]' derivation='None' name='[none:Category:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Segment]' derivation='None' name='[none:Segment:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Sales]' derivation='Sum' name='[sum:Sales:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <computed-sort column='[federated.0bw076a1xiuj1413410f107360if].[none:Category:nk]' direction='DESC' using='[federated.0bw076a1xiuj1413410f107360if].[sum:Sales:qk]' />
+          <filter class='categorical' column='[federated.0bw076a1xiuj1413410f107360if].[none:Segment:nk]'>
+            <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+              <groupfilter function='member' level='[none:Segment:nk]' member='&quot;Consumer&quot;' />
+              <groupfilter function='member' level='[none:Segment:nk]' member='&quot;Corporate&quot;' />
+              <groupfilter function='member' level='[none:Segment:nk]' member='&quot;Home Office&quot;' />
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.0bw076a1xiuj1413410f107360if].[none:Segment:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='rows' value='false' />
+          </style-rule>
+          <style-rule element='quick-filter'>
+            <format attr='title' field='[federated.0bw076a1xiuj1413410f107360if].[none:Segment:nk]' value='Segment'>
+              <formatted-text>
+                <run fontcolor='#ffffff' fontname='Tableau Semibold' fontsize='8'>Segment</run>
+              </formatted-text>
+            </format>
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#416ee4' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0bw076a1xiuj1413410f107360if].[none:Category:nk]</rows>
+        <cols>[federated.0bw076a1xiuj1413410f107360if].[sum:Sales:qk]</cols>
+      </table>
+      <simple-id uuid='{63883CC6-D5DE-415D-AFF4-1DB5D43C9DCE}' />
+    </worksheet>
+    <worksheet name='Sales_per_month'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sheet1 (Tableau Dashboard Data)' name='federated.0bw076a1xiuj1413410f107360if' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0bw076a1xiuj1413410f107360if'>
+            <column datatype='date' name='[Date]' role='dimension' type='ordinal' />
+            <column datatype='real' name='[Sales]' role='measure' type='quantitative' />
+            <column-instance column='[Date]' derivation='Month' name='[mn:Date:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Sales]' derivation='Sum' name='[sum:Sales:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-color' value='#416ee4' />
+                <format attr='mark-markers-mode' value='all' />
+                <format attr='size' value='0.75762432813644409' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0bw076a1xiuj1413410f107360if].[sum:Sales:qk]</rows>
+        <cols>[federated.0bw076a1xiuj1413410f107360if].[mn:Date:ok]</cols>
+      </table>
+      <simple-id uuid='{FD833105-F17E-4EB2-82DE-236F0883C44B}' />
+    </worksheet>
+    <worksheet name='sales_by_state'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Sheet1 (Tableau Dashboard Data)' name='federated.0bw076a1xiuj1413410f107360if' />
+          </datasources>
+          <mapsources>
+            <mapsource name='Tableau' />
+          </mapsources>
+          <datasource-dependencies datasource='federated.0bw076a1xiuj1413410f107360if'>
+            <column datatype='string' name='[Country]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column datatype='real' name='[Sales]' role='measure' type='quantitative' />
+            <column datatype='string' name='[State]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column-instance column='[Country]' derivation='None' name='[none:Country:nk]' pivot='key' type='nominal' />
+            <column-instance column='[State]' derivation='None' name='[none:State:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Sales]' derivation='Sum' name='[sum:Sales:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.0bw076a1xiuj1413410f107360if].[Longitude (generated)]' field-type='quantitative' max='-7536656.4032642264' min='-14520929.696610874' projection='EPSG:3857' range-type='fixed' scope='cols' type='space' />
+            <encoding attr='space' class='0' field='[federated.0bw076a1xiuj1413410f107360if].[Latitude (generated)]' field-type='quantitative' max='6906492.7076141201' min='3147123.728997401' projection='EPSG:3857' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='map'>
+            <format attr='washout' value='0.0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0bw076a1xiuj1413410f107360if].[sum:Sales:qk]' />
+              <text column='[federated.0bw076a1xiuj1413410f107360if].[none:State:nk]' />
+              <text column='[federated.0bw076a1xiuj1413410f107360if].[sum:Sales:qk]' />
+              <lod column='[federated.0bw076a1xiuj1413410f107360if].[none:Country:nk]' />
+              <lod column='[federated.0bw076a1xiuj1413410f107360if].[none:State:nk]' />
+              <geometry column='[federated.0bw076a1xiuj1413410f107360if].[Geometry (generated)]' />
+            </encodings>
+            <style>
+              <style-rule element='datalabel'>
+                <format attr='color-mode' value='user' />
+                <format attr='font-family' value='Tableau Semibold' />
+                <format attr='color' value='#79706e' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.0bw076a1xiuj1413410f107360if].[Latitude (generated)]</rows>
+        <cols>[federated.0bw076a1xiuj1413410f107360if].[Longitude (generated)]</cols>
+      </table>
+      <simple-id uuid='{95551656-835F-4010-96B1-76AE868DADCD}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Sales Dashboard'>
+      <style />
+      <size maxheight='1800' maxwidth='1700' minheight='1800' minwidth='1700' sizing-mode='fixed' />
+      <datasources>
+        <datasource caption='Sheet1 (Tableau Dashboard Data)' name='federated.0bw076a1xiuj1413410f107360if' />
+      </datasources>
+      <datasource-dependencies datasource='federated.0bw076a1xiuj1413410f107360if'>
+        <column datatype='string' name='[Segment]' role='dimension' type='nominal' />
+        <column-instance column='[Segment]' derivation='None' name='[none:Segment:nk]' pivot='key' type='nominal' />
+      </datasource-dependencies>
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='99112' id='5' is-scaled='1' param='/Users/mohityadav/Downloads/drive-download-20250825T071753Z-1-001/Background.png' type-v2='bitmap' w='99058' x='471' y='444'>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+        <zone forceUpdate='true' h='5778' id='6' type-v2='text' w='38706' x='3059' y='29111'>
+          <formatted-text>
+            <run fontcolor='#ffffff' fontname='Tableau Semibold' fontsize='28'>SALES DASHBOARD USA 2025</run>
+          </formatted-text>
+        </zone>
+        <zone forceUpdate='true' h='2167' id='7' type-v2='text' w='5882' x='3000' y='36056'>
+          <formatted-text>
+            <run fontcolor='#416ee4' fontname='Tableau Semibold' fontsize='14'>Sales</run>
+          </formatted-text>
+        </zone>
+        <zone h='1667' id='8' type-v2='text' w='5882' x='35059' y='36278'>
+          <formatted-text>
+            <run fontcolor='#416ee4' fontname='Tableau Semibold' fontsize='14'>Profit</run>
+          </formatted-text>
+        </zone>
+        <zone forceUpdate='true' h='1667' id='9' type-v2='text' w='8353' x='67176' y='36278'>
+          <formatted-text>
+            <run fontcolor='#416ee4' fontname='Tableau Semibold' fontsize='14'># of Customers</run>
+          </formatted-text>
+        </zone>
+        <zone forceUpdate='true' h='1722' id='10' type-v2='text' w='5882' x='2647' y='44778'>
+          <formatted-text>
+            <run bold='true' fontcolor='#416ee4' fontname='Tableau Semibold' fontsize='8'>Sales Per Month</run>
+          </formatted-text>
+        </zone>
+        <zone forceUpdate='true' h='1667' id='11' type-v2='text' w='5882' x='51588' y='45056'>
+          <formatted-text>
+            <run bold='true' fontcolor='#416ee4' fontname='Tableau Semibold' fontsize='8'>Sales by State</run>
+          </formatted-text>
+        </zone>
+        <zone h='1667' id='12' type-v2='text' w='5882' x='2765' y='58111'>
+          <formatted-text>
+            <run bold='true' fontcolor='#416ee4' fontname='Tableau Semibold' fontsize='8'>Sales by Category</run>
+          </formatted-text>
+        </zone>
+        <zone h='10500' id='13' name='Sales_per_month' show-title='false' w='46941' x='2647' y='46111' />
+        <zone h='10389' id='14' name='Sales_by_Category' show-title='false' w='47000' x='2647' y='59389' />
+        <zone h='23111' id='15' name='sales_by_state' show-title='false' w='45412' x='51706' y='46556' />
+        <zone h='4222' id='16' name='sales_by_state' pane-specification-id='0' param='[federated.0bw076a1xiuj1413410f107360if].[sum:Sales:qk]' show-title='false' type-v2='color' w='8235' x='88588' y='46778' />
+        <zone h='4389' id='17' name='KPI_Sales' show-title='false' w='26882' x='3059' y='37611' />
+        <zone h='4389' id='18' name='KPI_Profit' show-title='false' w='26647' x='36294' y='37389' />
+        <zone h='4389' id='19' name='KPI_#_of_Customers' show-title='false' w='21706' x='72471' y='37667' />
+        <zone h='3611' id='20' mode='checkdropdown' name='Sales_by_Category' param='[federated.0bw076a1xiuj1413410f107360if].[none:Segment:nk]' type-v2='filter' values='database' w='9412' x='87294' y='30278' />
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1850' minheight='1850' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='22' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='99112' id='21' param='vert' type-v2='layout-flow' w='99058' x='471' y='444'>
+                <zone fixed-size='280' h='99112' id='5' is-fixed='true' is-scaled='1' param='/Users/mohityadav/Downloads/drive-download-20250825T071753Z-1-001/Background.png' type-v2='bitmap' w='99058' x='471' y='444'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone forceUpdate='true' h='5778' id='6' type-v2='text' w='38706' x='3059' y='29111'>
+                  <formatted-text>
+                    <run fontcolor='#ffffff' fontname='Tableau Semibold' fontsize='28'>SALES DASHBOARD USA 2025</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone forceUpdate='true' h='2167' id='7' type-v2='text' w='5882' x='3000' y='36056'>
+                  <formatted-text>
+                    <run fontcolor='#416ee4' fontname='Tableau Semibold' fontsize='14'>Sales</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='1667' id='8' type-v2='text' w='5882' x='35059' y='36278'>
+                  <formatted-text>
+                    <run fontcolor='#416ee4' fontname='Tableau Semibold' fontsize='14'>Profit</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone forceUpdate='true' h='1667' id='9' type-v2='text' w='8353' x='67176' y='36278'>
+                  <formatted-text>
+                    <run fontcolor='#416ee4' fontname='Tableau Semibold' fontsize='14'># of Customers</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='79' h='4389' id='18' is-fixed='true' name='KPI_Profit' show-title='false' w='26647' x='36294' y='37389'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='79' h='4389' id='17' is-fixed='true' name='KPI_Sales' show-title='false' w='26882' x='3059' y='37611'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='79' h='4389' id='19' is-fixed='true' name='KPI_#_of_Customers' show-title='false' w='21706' x='72471' y='37667'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone forceUpdate='true' h='1722' id='10' type-v2='text' w='5882' x='2647' y='44778'>
+                  <formatted-text>
+                    <run bold='true' fontcolor='#416ee4' fontname='Tableau Semibold' fontsize='8'>Sales Per Month</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone forceUpdate='true' h='1667' id='11' type-v2='text' w='5882' x='51588' y='45056'>
+                  <formatted-text>
+                    <run bold='true' fontcolor='#416ee4' fontname='Tableau Semibold' fontsize='8'>Sales by State</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='189' h='10500' id='13' is-fixed='true' name='Sales_per_month' show-title='false' w='46941' x='2647' y='46111'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='23111' id='15' is-fixed='true' name='sales_by_state' show-title='false' w='45412' x='51706' y='46556'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='4222' id='16' name='sales_by_state' pane-specification-id='0' param='[federated.0bw076a1xiuj1413410f107360if].[sum:Sales:qk]' show-title='false' type-v2='color' w='8235' x='88588' y='46778'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='1667' id='12' type-v2='text' w='5882' x='2765' y='58111'>
+                  <formatted-text>
+                    <run bold='true' fontcolor='#416ee4' fontname='Tableau Semibold' fontsize='8'>Sales by Category</run>
+                  </formatted-text>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='3611' id='20' mode='checkdropdown' name='Sales_by_Category' param='[federated.0bw076a1xiuj1413410f107360if].[none:Segment:nk]' type-v2='filter' values='database' w='9412' x='87294' y='30278'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='187' h='10389' id='14' is-fixed='true' name='Sales_by_Category' show-title='false' w='47000' x='2647' y='59389'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{EA7DAFDB-EEB7-4FE5-A320-ECFBFEC27DB4}' />
+    </dashboard>
+  </dashboards>
+  <windows source-height='30'>
+    <window class='worksheet' name='Sales_per_month'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{8615621D-2C4E-4069-B624-199023DD4717}' />
+    </window>
+    <window class='worksheet' name='Sales_by_Category'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{3AB49DBC-3B2C-4679-9813-1256F3325F43}' />
+    </window>
+    <window class='worksheet' name='sales_by_state'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0bw076a1xiuj1413410f107360if].[sum:Sales:qk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{35F78476-48B0-485B-96E4-CF4268305C02}' />
+    </window>
+    <window class='worksheet' name='KPI_Sales'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{D76397F5-64E9-4C38-B6FF-0FB3978CEBD7}' />
+    </window>
+    <window class='worksheet' name='KPI_Profit'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{4F84CA67-AA7D-4C06-AE34-A91771AEF4C0}' />
+    </window>
+    <window class='worksheet' name='KPI_#_of_Customers'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{FBAD18BA-4285-4185-BC2F-984D5E6E86ED}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Sales Dashboard'>
+      <viewpoints>
+        <viewpoint name='KPI_#_of_Customers'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='KPI_Profit'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='KPI_Sales'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sales_by_Category'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sales_per_month'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='sales_by_state'>
+          <zoom type='entire-view' />
+          <default-map-tool-selection tool='1' />
+        </viewpoint>
+      </viewpoints>
+      <active id='20' />
+      <simple-id uuid='{BB8C08FB-A0BB-449F-B82A-1F63F5AC688C}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='384' name='Sales Dashboard' width='384'>
+      iVBORw0KGgoAAAANSUhEUgAAAYAAAAGACAYAAACkx7W/AAAACXBIWXMAAA7DAAAOwwHHb6hk
+      AAAgAElEQVR4nO3dd3gUZeIH8O9sS+89pCeEFEJIoYXeQ1EQARXsinqe5edZT+9Oz/MsZ/f0
+      VNTDclbsBaQI0kuAQAg9vZDee7bM74/NLtnshiZL8f1+nofnYWdnZ2d2N+933jYjybIsg4iI
+      hKO40DtAREQXBgOAiEhQDAAiIkExAIiIBMUAICISFAOAiEhQDAAiIkExAIiIBMUAICISFAOA
+      iEhQDAAiIkExAIiIBMUAICISFAOAiEhQDAAiIkExAIiIBMUAICISFAOAiEhQDAAiIkExAIiI
+      BMUAICISFAOAiEhQDAAiIkExAIiIBMUAICISFAOAiEhQDAAiIkExAIiIBMUAICISFAOAiEhQ
+      DAAiIkExAIiIBMUAICISFAOAiEhQDAAiIkExAIiIBMUAICISFAOAiEhQDAAiIkExAIiIBMUA
+      ICISFAOAiEhQDAAiIkExAIiIBMUAICISFAOAiEhQDAAiIkExAIiIBMUAICISFAOAiEhQDAAi
+      IkExAIiIBMUAICISFAOAiEhQDAAiIkExAIiIBMUAICISFAOAiEhQDAAiIkExAIiIBMUAICIS
+      FAOAiEhQDAAiIkExAIiIBMUAICISFAOAiEhQDAAiIkExAIiIBMUAICISFAOAiEhQDAAiIkEx
+      AIiIBMUAICISFAOAiEhQDAAiIkExAIiIBMUAICISFAOAiEhQDAAiIkExAIiIBMUAICISFAOA
+      iEhQDAAiIkExAIiIBMUAICISFAOAiEhQDAAiIkExAIiIBMUAICISFAOAiEhQDAAiIkExAIiI
+      BMUAICISFAOAiEhQDAAiIkExAIiIBMUAICISFAOAiEhQDAAiIkExAIiIBMUAICISFAOAiEhQ
+      DAAiIkExAIiIBMUAICISFAOAiEhQDAAiIkExAIiIBMUAICISFAOAiEhQDAAiIkExAIiIBMUA
+      ICISFAOAiEhQDAAiIkExAIiIBMUAICISFAOAiEhQDAAiIkExAIiIBMUAICISFAOAiEhQDAAi
+      IkExAIiIBMUAICISFAOAiEhQDAAiIkExAIiIBMUAICISFAOAiEhQDAAiIkExAIiIBMUAICIS
+      FAOAiEhQDAAiIkExAIiIBMUAICISFAOAiEhQDAAiIkExAIiIBMUAICISFAOAiEhQDAAiIkEx
+      AIiIBMUAICISFAOAiEhQDAAiIkExAIiIBMUAICISFAOAiEhQDAAiIkExAIiIBMUAICISFAOA
+      iEhQDAAiIkExAIiIBMUAICISFAOAiEhQDAAiIkExAIiIBMUAICISFAOAiEhQDAAiIkExAIiI
+      BMUAICISFAOAiEhQDAAiIkExAIiIBMUAICISFAOAiEhQDAAiIkExAIiIBMUAICISFAOAiEhQ
+      DAAiIkExAIiIBMUAICISFAOAiEhQDAAiIkExAIiIBMUAICISFAOAiEhQDAAiIkExAIiIBMUA
+      ICISFAOAiEhQDAAiIkExAIiIBMUAICISFAOAiEhQDAAiIkExAIiIBMUAICISFAOAiEhQDAAi
+      IkExAIiIBMUAICISFAOAiEhQDAAiIkExAIiIBMUAICISFAOAiEhQDAAiIkExAIiIBMUAICIS
+      FAOAiEhQDAAiIkExAIiIBMUAICISFAOAiEhQDAAiIkExAIiIBMUAICISFAOAiEhQDAAiIkEx
+      AIiIBMUAICISFAOAiEhQDAAiIkExAIiIBMUAICISFAOAiEhQDAAiIkExAIiIBMUAICISFAOA
+      iEhQDAAiIkExAIiIBMUAICISFAOAiEhQDAAiIkExAIiIBMUAICISFAOAiEhQDAAiIkExAIiI
+      BMUAICISFAOAiEhQDAAiIkExAIiIBMUAICISFAOAiEhQDAAiIkExAIiIBMUAICISFAOAiEhQ
+      DAAiIkExAIiIBMUAICISFAOAiEhQDAAiIkExAIiIBMUAICISlKq/J7Ra7fncDyIiOs/6DQCd
+      Tnc+94OIiM4zNgEREQmKAUBEJCgGABGRoBgARESCYgAQEQmKAUBEJCgGABGRoBgARESCYgAQ
+      EQmKAUBEJCgGABGRoBgARESCYgAQEQmKAUBEJKh+Lwd9rsiyDK1Wh8LKRmw6WIXK+g4YZNne
+      b0tERKdg1wAwGAworGjAs1/ux6q9ldAZWPATEV0s7BYABoMB+/Krcesb21DR0GmvtyEiorNk
+      lz4AWZbR2NKB+5ftYuFPRHSRslsn8JebC3C4vMVemyciot/ILgGg1erw/a5ye2yaiIjOEfsE
+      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
+      TkSuQmCC
+    </thumbnail>
+  </thumbnails>
+</workbook>
